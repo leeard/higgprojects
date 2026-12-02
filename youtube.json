@@ -1,6 +1,12 @@
 {
   "shorts": [
     {
+      "id": "_sdXIHipjfw",
+      "title": "My Hot Glue Fix Did NOT Hold #shorts",
+      "thumbnail": "https://i.ytimg.com/vi/_sdXIHipjfw/hqdefault.jpg",
+      "publishedAt": "2026-12-01T23:26:03Z"
+    },
+    {
       "id": "PS8i1Rnxicw",
       "title": "Dull Knife to Paper-Slicing. Had This Sharpener for Years. #shorts",
       "thumbnail": "https://i.ytimg.com/vi/PS8i1Rnxicw/hqdefault.jpg",
@@ -29,12 +35,6 @@
       "title": "Racing the Rain to Get the Leaves Up #shorts",
       "thumbnail": "https://i.ytimg.com/vi/yJ0DPuGYALU/hqdefault.jpg",
       "publishedAt": "2026-11-19T01:18:30Z"
-    },
-    {
-      "id": "R7ElSTdgFOk",
-      "title": "Woody get a haircut",
-      "thumbnail": "https://i.ytimg.com/vi/R7ElSTdgFOk/hqdefault.jpg",
-      "publishedAt": "2026-10-31T23:49:03Z"
     }
   ],
   "videos": [
@@ -213,22 +213,12 @@
           "link": "https://geni.us/DTVTQ"
         }
       ]
-    },
-    {
-      "id": "Yz9o-hqgDAE",
-      "title": "A wireless magnetic work bar that’s pretty dang sweet",
-      "items": [
-        {
-          "name": "A wireless magnetic work bar that’s pretty dang sweet",
-          "link": "https://geni.us/4SC2N"
-        }
-      ]
     }
   ],
   "stats": {
     "subscriberCount": "9340",
-    "videoCount": "544",
-    "viewCount": "869329",
-    "updatedAt": "2026-12-01T06:21:16Z"
+    "videoCount": "545",
+    "viewCount": "869562",
+    "updatedAt": "2026-12-02T06:20:22Z"
   }
 }
