@@ -1,6 +1,12 @@
 {
   "shorts": [
     {
+      "id": "3Yw4_EimfMs",
+      "title": "Was this ref justified?",
+      "thumbnail": "https://i.ytimg.com/vi/3Yw4_EimfMs/hqdefault.jpg",
+      "publishedAt": "2026-12-03T02:32:26Z"
+    },
+    {
       "id": "_sdXIHipjfw",
       "title": "My Hot Glue Fix Did NOT Hold #shorts",
       "thumbnail": "https://i.ytimg.com/vi/_sdXIHipjfw/hqdefault.jpg",
@@ -29,12 +35,6 @@
       "title": "I Put the Riding Mower in 6th Gear #shorts",
       "thumbnail": "https://i.ytimg.com/vi/fXFNG-yP9b8/hqdefault.jpg",
       "publishedAt": "2026-11-22T13:08:11Z"
-    },
-    {
-      "id": "yJ0DPuGYALU",
-      "title": "Racing the Rain to Get the Leaves Up #shorts",
-      "thumbnail": "https://i.ytimg.com/vi/yJ0DPuGYALU/hqdefault.jpg",
-      "publishedAt": "2026-11-19T01:18:30Z"
     }
   ],
   "videos": [
@@ -217,8 +217,8 @@
   ],
   "stats": {
     "subscriberCount": "9340",
-    "videoCount": "545",
-    "viewCount": "869562",
-    "updatedAt": "2026-12-02T06:20:22Z"
+    "videoCount": "546",
+    "viewCount": "870260",
+    "updatedAt": "2026-12-03T06:20:08Z"
   }
 }
